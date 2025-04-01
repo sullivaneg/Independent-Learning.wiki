@@ -7,6 +7,6 @@ I wanted to get some independent knowledge in different interesting aspects of m
 # Themes
 * [Cybersecurity](https://github.com/sullivaneg/Independent-Learning/wiki/Cybersecurity)
 * [System Administration](https://github.com/sullivaneg/Independent-Learning/wiki/System-Administration)
-* [Networking]
+* [Networking]()
 * Ethical Hacking / Pentesting
 * Physical Hacking
