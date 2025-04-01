@@ -5,7 +5,7 @@ Welcome to the Independent-Learning wiki!
 I wanted to get some independent knowledge in different interesting aspects of my major/career. Here's a way to track all the resources I'm using and learning I'm doing
 ***
 # Themes
-* Cybersecurity
+* [Cybersecurity](https://github.com/sullivaneg/Independent-Learning/wiki/Cybersecurity)
 * System Administration
 * Networking
 * Ethical Hacking / Pentesting
