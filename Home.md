@@ -8,5 +8,5 @@ I wanted to get some independent knowledge in different interesting aspects of m
 * [Cybersecurity](https://github.com/sullivaneg/Independent-Learning/wiki/Cybersecurity)
 * [System Administration](https://github.com/sullivaneg/Independent-Learning/wiki/System-Administration)
 * [Networking](https://github.com/sullivaneg/Independent-Learning/wiki/Networking)
-* [Ethical Hacking / Pentesting]()
+* [Ethical Hacking / Pentesting](https://github.com/sullivaneg/Independent-Learning/wiki/Ethical-Hacking-and-Pentesting)
 * [Physical Hacking]()
