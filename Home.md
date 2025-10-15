@@ -10,4 +10,4 @@ I wanted to get some independent knowledge in different interesting aspects of m
 * [Networking](https://github.com/sullivaneg/Independent-Learning/wiki/Networking)
 * [Ethical Hacking / Pentesting](https://github.com/sullivaneg/Independent-Learning/wiki/Ethical-Hacking-and-Pentesting)
 * [Physical Hacking](https://github.com/sullivaneg/Independent-Learning/wiki/Physical-Hacking)
-*[[Splunk Learning]]
+* [[Splunk Learning]]
