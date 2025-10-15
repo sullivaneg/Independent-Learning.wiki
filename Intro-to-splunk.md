@@ -65,6 +65,57 @@ splunk is a software platform. It collects indexes, searches and analyzed machin
 > This query searches the web security appliance data in the network index, and counts the number of visits that have been prohibited sites in the environment. It stores the count in a field called "Visits"
 > adding ```by cs_username``` at the end we can split the count by employee.
 * You can add ```| search Visits``` to then query the results further sorting
+* Search terms, command names, clauses, and functions are NOT case sensitive.
+> * If a command references a value the value WILL be case sensitive
+* Default search terms are the most powerful
+> * index
+> * source
+> * host
+> * sourcetype
+* inclusion is better than exclusion. I.e better to search for ```access denied``` than ```NOT access granted```
+* use OR or IN operators instead of wildcards when possible
+
+***
+
+## Knowledge Objects
+* help you + users discover and analyze data
+* 5 categories
+> 1. Data Interpretation
+> 2. Data Classification
+> 3. Data Enrichment
+> 4. Data Normalization
+> 5. Data Models (search-time mapping of knowledge)
+* Knowledge Managers oversee creation, implement naming conventions, normalize event data and create models. 
+
+### Data Interpetation
+* Fields
+* Field extractions
+* Calculated fields
+
+### Data Classification
+* Event Types
+* Transaction
+
+### Data Enrichment
+* Lookups
+* Workflow Actions
+
+### Data Normalization
+* Tags
+* Field Aliases
+
+### Data Models
+* Hierarchically structured datasets
+
+### Creating Reports
+* You can save queries as reports and if you exclude the time picker whenever people open them the data will be repopulated. Kind of like defining a function in programming.
+* Can schedule reports
+
+### Creating Dashboards
+* Can save visualizations of reports or results from searches to our dashboard
+* 
+
+
 
 
 
